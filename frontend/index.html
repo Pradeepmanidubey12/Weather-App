@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101827">
+    <meta name="description" content="Check current weather conditions for cities around the world.">
+    <title>Weather App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page-shell">
+        <div class="ambient ambient-one"></div>
+        <div class="ambient ambient-two"></div>
+
+        <section class="weather-card" aria-label="Weather application">
+            <header class="app-header">
+                <div class="brand-mark" aria-hidden="true">
+                    <span class="brand-sun"></span>
+                    <span class="brand-cloud"></span>
+                </div>
+                <div class="brand-copy">
+                    <p class="eyebrow">WEATHER DASHBOARD</p>
+                    <h1>Sky<span>Cast</span></h1>
+                </div>
+                <span class="live-indicator"><span></span> LIVE</span>
+            </header>
+
+            <div class="intro">
+                <p class="section-kicker">YOUR LOCAL FORECAST</p>
+                <h2>Weather, at a glance.</h2>
+                <p class="intro-copy">Find the latest conditions for any city.</p>
+            </div>
+
+            <form class="search" role="search">
+                <label class="sr-only" for="city-search">Search for a city</label>
+                <span class="search-symbol" aria-hidden="true">⌕</span>
+                <input id="city-search" type="text" placeholder="Search city..." autocomplete="off" spellcheck="false">
+                <button type="submit" aria-label="Search weather">
+                    <img src="images/search.png" alt="">
+                </button>
+            </form>
+
+            <p class="error" role="alert" aria-live="polite"></p>
+            <p class="loading" role="status" aria-live="polite">Fetching weather details...</p>
+
+            <section class="weather" aria-live="polite" aria-label="Current weather">
+                <div class="weather-topline">
+                    <span class="weather-label">CURRENT WEATHER</span>
+                    <span class="weather-dot"></span>
+                </div>
+
+                <div class="weather-main">
+                    <div class="weather-copy">
+                        <p class="temp">--°C</p>
+                        <h2 class="city">City</h2>
+                        <p class="description">Weather conditions</p>
+                    </div>
+                    <div class="weather-art">
+                        <img src="images/clouds.png" class="weather-icon" alt="Current weather condition">
+                    </div>
+                </div>
+
+                <div class="details">
+                    <div class="detail-card">
+                        <div class="detail-icon humidity-icon">
+                            <img src="images/humidity.png" alt="">
+                        </div>
+                        <div>
+                            <p class="detail-label">HUMIDITY</p>
+                            <p class="humidity">--%</p>
+                        </div>
+                    </div>
+                    <div class="detail-card">
+                        <div class="detail-icon wind-icon">
+                            <img src="images/wind.png" alt="">
+                        </div>
+                        <div>
+                            <p class="detail-label">WIND SPEED</p>
+                            <p class="wind">-- km/h</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="card-footer">
+                <span>WEATHER INFORMATION</span>
+                <span>Powered by OpenWeatherMap</span>
+            </footer>
+        </section>
+
+        <p class="page-caption">A little clarity for your day.</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
