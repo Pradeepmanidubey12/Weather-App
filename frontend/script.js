@@ -1,5 +1,5 @@
 // Keep this URL pointed at your deployed Render backend before publishing.
-const API_BASE_URL = "http://localhost:5000";
+const API_BASE_URL = "https://skycast-weather-api-u536.onrender.com";
 
 const searchForm = document.querySelector(".search");
 const searchBox = document.querySelector(".search input");
